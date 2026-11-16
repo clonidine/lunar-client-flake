@@ -12,13 +12,13 @@
       pkgs = nixpkgs.legacyPackages.${system};
 
       pname = "lunar-client";
-      version = "3.7.32";
+      version = "3.7.36";
 
       src = pkgs.fetchurl {
         # LUNAR_URL
-        url = "https://launcher-releases.lunarclientprod.com/master/6e18b5a4f4ebbd4c7ecff572f1700cedce1f248bcb157adce5ec49be9e081a23/Lunar%20Client-3.7.32-ow.AppImage"; # LUNAR_URL
+        url = "https://launcher-releases.lunarclientprod.com/master/6e18b5a4f4ebbd4c7ecff572f1700cedce1f248bcb157adce5ec49be9e081a23/Lunar%20Client-3.7.36-ow.AppImage"; # LUNAR_URL
         name = "lunar-client-${version}.AppImage";
-        sha256 = "sha256-uHGfXvvnodcDVtrv14G5pFrWv4Li0AEcLFePTxtdmfw="; # LUNAR_HASH
+        sha256 = "sha256-zBkJlaZ9t/J+tDivYtD7ZyiN7mtcZqeyv51P2YiHd+I="; # LUNAR_HASH
       };
 
       # 1. Extract the AppImage contents to retrieve the icon and .desktop file
